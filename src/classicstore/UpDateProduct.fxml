@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="366.0" prefWidth="554.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.UpDateProductController">
+   <children>
+      <Label fx:id="sizeLB" layoutX="34.0" layoutY="78.0" prefHeight="51.0" prefWidth="266.0" text=";lllll">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="brandLB" layoutX="34.0" layoutY="129.0" prefHeight="51.0" prefWidth="266.0" text=";lllll">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="priceLB" layoutX="34.0" layoutY="180.0" prefHeight="51.0" prefWidth="266.0" text=";lllll">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="titleLB" layoutX="34.0" layoutY="14.0" prefHeight="51.0" prefWidth="465.0" text="Label">
+         <font>
+            <Font name="System Bold Italic" size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="updateBT" layoutX="378.0" layoutY="305.0" mnemonicParsing="false" onAction="#updateBTact" prefHeight="33.0" prefWidth="134.0" text="Update conferm" />
+      <Button fx:id="backBT" layoutX="14.0" layoutY="305.0" mnemonicParsing="false" onAction="#backBTact" prefHeight="33.0" prefWidth="98.0" text="Back" />
+      <TextField fx:id="sizeTX" layoutX="370.0" layoutY="91.0" />
+      <TextField fx:id="brandTX" layoutX="370.0" layoutY="142.0" />
+      <TextField fx:id="priceTX" layoutX="370.0" layoutY="193.0" />
+      <Label fx:id="productTypeLB" layoutX="34.0" layoutY="231.0" prefHeight="51.0" prefWidth="266.0" text=";lllll">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="productTypeTX" layoutX="371.0" layoutY="244.0" />
+   </children>
+</AnchorPane>

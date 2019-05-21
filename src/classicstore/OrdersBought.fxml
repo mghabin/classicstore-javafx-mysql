@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="457.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.OrdersBoughtController">
+   <children>
+      <TableView fx:id="tableOrder" layoutX="3.0" layoutY="91.0" prefHeight="290.0" prefWidth="594.0">
+        <columns>
+          <TableColumn fx:id="orderIDCT" prefWidth="55.0" text="OrderID" />
+            <TableColumn fx:id="dateInPutCT" prefWidth="138.0" text="DateInPut" />
+          <TableColumn fx:id="employeeIDCT" prefWidth="110.0" text="EmployeeID" />
+            <TableColumn fx:id="supplierIDCT" prefWidth="129.0" text="SupplierID" />
+            <TableColumn fx:id="invoiceCT" prefWidth="161.0" text="Invoice" />
+        </columns>
+      </TableView>
+      <TextField fx:id="searchTX" layoutX="3.0" layoutY="14.0" onKeyPressed="#SearchTXact" promptText="Search" />
+      <Button layoutX="360.0" layoutY="388.0" mnemonicParsing="false" onAction="#moreDetailesBTact" prefHeight="45.0" prefWidth="226.0" text="MORE DETAILES">
+         <font>
+            <Font name="System Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="388.0" mnemonicParsing="false" onAction="#backBTact" prefHeight="45.0" prefWidth="94.0" text="Back">
+         <font>
+            <Font name="System Italic" size="12.0" />
+         </font>
+      </Button>
+      <CheckBox fx:id="ORIDCB" layoutX="189.0" layoutY="19.0" mnemonicParsing="false" text="order id" />
+      <CheckBox fx:id="DCB" layoutX="189.0" layoutY="61.0" mnemonicParsing="false" text="date" />
+      <CheckBox fx:id="EIDCB" layoutX="291.0" layoutY="19.0" mnemonicParsing="false" text="employee id" />
+      <CheckBox fx:id="SIDCB" layoutX="291.0" layoutY="61.0" mnemonicParsing="false" text="supplier id" />
+      <CheckBox fx:id="ICB" layoutX="414.0" layoutY="19.0" mnemonicParsing="false" text="invoice" />
+   </children>
+</AnchorPane>

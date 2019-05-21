@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry exported="true" kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry exported="true" kind="lib" path="dist/ClassicStore.jar"/>
+	<classpathentry exported="true" kind="lib" path="dist/lib/c3p0-0.9.1-pre6.jar"/>
+	<classpathentry exported="true" kind="lib" path="dist/lib/jboss-common-jdbc-wrapper-src.jar"/>
+	<classpathentry exported="true" kind="lib" path="dist/lib/jboss-common-jdbc-wrapper.jar"/>
+	<classpathentry exported="true" kind="lib" path="dist/lib/mysql-connector-java-8.0.15.jar"/>
+	<classpathentry exported="true" kind="lib" path="dist/lib/protobuf-java-3.6.1.jar"/>
+	<classpathentry exported="true" kind="lib" path="dist/lib/slf4j-api-1.6.1.jar"/>
+	<classpathentry kind="lib" path="lib/mysql-connector-java-8.0.15.jar"/>
+	<classpathentry kind="output" path="build/classes"/>
+</classpath>

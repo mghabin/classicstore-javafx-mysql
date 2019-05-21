@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="644.0" prefWidth="501.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.ShowOrdersController">
+   <children>
+      <TableView fx:id="tableOrder" layoutX="21.0" layoutY="111.0" prefHeight="480.0" prefWidth="455.0">
+        <columns>
+          <TableColumn fx:id="OID" prefWidth="75.0" text="Order ID" />
+          <TableColumn fx:id="ODATE" prefWidth="116.98725891113281" text="Date Of Order" />
+            <TableColumn fx:id="CID" prefWidth="90.95219421386719" text="Customer ID" />
+            <TableColumn fx:id="EID" prefWidth="94.99996948242188" text="Employee ID" />
+            <TableColumn fx:id="TotalPrice" prefWidth="75.0" text="Total Price" />
+        </columns>
+      </TableView>
+      <Button fx:id="invoiceBTN" layoutX="378.0" layoutY="603.0" mnemonicParsing="false" onAction="#invoiceOnAct" text="show invoice" />
+      <Button fx:id="backordersBTN" layoutX="148.0" layoutY="603.0" mnemonicParsing="false" onAction="#backordersOnAct" text="Back To Orders" />
+      <Button fx:id="backhomeBTN" alignment="BASELINE_LEFT" layoutX="21.0" layoutY="603.0" mnemonicParsing="false" onAction="#backhomeOnAct" prefHeight="27.0" prefWidth="114.0" text="Back To Home" />
+      <Label layoutX="22.0" layoutY="21.0" text="ALL SELLING ORDERS" underline="true">
+         <font>
+            <Font name="Apple Symbols" size="30.0" />
+         </font>
+      </Label>
+      <TextField fx:id="searchTX" layoutX="22.0" layoutY="74.0" onKeyTyped="#SearchTXonrel" promptText="Search" />
+   </children>
+</AnchorPane>

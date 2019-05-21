@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="599.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.OrdersController">
+   <children>
+      <Button fx:id="backBTN" layoutX="14.0" layoutY="560.0" mnemonicParsing="false" onAction="#back" text="back" />
+      <Button fx:id="showOrdersBTN" layoutX="614.0" layoutY="560.0" mnemonicParsing="false" onAction="#showOrders" prefHeight="27.0" prefWidth="120.0" text="Show All Orders" />
+      <Button fx:id="makeOrderBTN" layoutX="745.0" layoutY="560.0" mnemonicParsing="false" onAction="#makeOrder" text="make order" />
+      <TableView fx:id="tableSelected" layoutX="456.0" layoutY="126.0" prefHeight="418.0" prefWidth="378.0">
+         <columns>
+            <TableColumn fx:id="OProductBarcode" prefWidth="100.0" text="Barcode" />
+            <TableColumn fx:id="OProductBrand" prefWidth="101.0" text="Brand" />
+            <TableColumn fx:id="OProductSize" prefWidth="57.0" text="Size" />
+            <TableColumn fx:id="OProductPrice" prefWidth="60.0" text="Price" />
+            <TableColumn fx:id="OProductQuantity" prefWidth="59.0" text="Quantity" />
+         </columns>
+      </TableView>
+      <TextField fx:id="searchTX" layoutX="17.0" layoutY="88.0" onKeyTyped="#SearchTXonrel" promptText="Search" />
+      <Button fx:id="moveToOrder" layoutX="409.0" layoutY="301.0" mnemonicParsing="false" onAction="#moveToTable" text="&gt;&gt;" />
+      <TableView fx:id="tableAll" layoutX="17.0" layoutY="126.0" prefHeight="418.0" prefWidth="378.0">
+         <columns>
+            <TableColumn fx:id="productBarcode" prefWidth="97.0" text="Barcode" />
+            <TableColumn fx:id="productBrand" prefWidth="98.0" text="Brand" />
+            <TableColumn fx:id="productSize" minWidth="0.0" prefWidth="60.0" text="Size" />
+            <TableColumn fx:id="productPrice" prefWidth="62.0" text="Price" />
+            <TableColumn fx:id="productQuantity" prefWidth="59.0" text="Quantity" />
+         </columns>
+      </TableView>
+      <TextField fx:id="quantityTxt" layoutX="408.0" layoutY="258.0" prefHeight="27.0" prefWidth="35.0" />
+      <Label layoutX="400.0" layoutY="234.0" text="quantity" />
+      <Button fx:id="moveToProducts" layoutX="409.0" layoutY="335.0" mnemonicParsing="false" onAction="#moveBack" prefHeight="27.0" prefWidth="35.0" text="&lt;&lt;" />
+      <DatePicker fx:id="dateTxt" layoutX="595.0" layoutY="88.0" />
+      <Label layoutX="495.0" layoutY="93.0" text="Date Of Order" />
+      <Label layoutX="17.0" layoutY="14.0" prefHeight="33.0" prefWidth="240.0" text="ORDERS PAGE" underline="true">
+         <font>
+            <Font name="System Bold Italic" size="19.0" />
+         </font>
+      </Label>
+      <CheckBox fx:id="brandCB" layoutX="101.0" layoutY="57.0" mnemonicParsing="false" text="brand" />
+      <CheckBox fx:id="sizeCB" layoutX="168.0" layoutY="57.0" mnemonicParsing="false" text="size" />
+      <CheckBox fx:id="priceCB" layoutX="230.0" layoutY="57.0" mnemonicParsing="false" text="price" />
+      <CheckBox fx:id="barcodeCB" layoutX="14.0" layoutY="57.0" mnemonicParsing="false" text="barcode" />
+      <Label layoutX="495.0" layoutY="57.0" prefHeight="17.0" prefWidth="87.0" text="Customer ID" />
+      <TextField fx:id="cidTxt" layoutX="595.0" layoutY="52.0" />
+      <Button fx:id="showcustomersBTN" layoutX="476.0" layoutY="560.0" mnemonicParsing="false" onAction="#showcustomersOnAct" prefHeight="27.0" prefWidth="128.0" text="Show Customers" />
+   </children>
+</AnchorPane>

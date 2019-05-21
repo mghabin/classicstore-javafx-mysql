@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="493.0" prefWidth="669.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.AllProductsController">
+   <children>
+      <Label alignment="CENTER" layoutX="215.0" layoutY="14.0" prefHeight="43.0" prefWidth="170.0" text="products">
+         <font>
+            <Font name="System Italic" size="22.0" />
+         </font>
+      </Label>
+      <TableView fx:id="AllproTB" layoutX="17.0" layoutY="85.0" prefHeight="297.0" prefWidth="636.0">
+        <columns>
+          <TableColumn fx:id="brandCT" prefWidth="145.0" text="Brand" />
+            <TableColumn fx:id="productTypeCT" prefWidth="118.0" text="productType" />
+          <TableColumn fx:id="sizeCT" prefWidth="122.0" text="Size" />
+            <TableColumn fx:id="barcodeCT" prefWidth="250.0" text="Barcode" />
+        </columns>
+      </TableView>
+      <TextField fx:id="searchTX" layoutX="17.0" layoutY="57.0" onKeyPressed="#searchTXact" promptText="Search" />
+      <Button fx:id="backBT" layoutX="17.0" layoutY="402.0" mnemonicParsing="false" onAction="#backBTact" prefHeight="25.0" prefWidth="78.0" text="Back">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font></Button>
+      <Button fx:id="deleteBT" layoutX="575.0" layoutY="402.0" mnemonicParsing="false" onAction="#deleteBTact" prefHeight="25.0" prefWidth="78.0" text="delete">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="insertBT" layoutX="480.0" layoutY="402.0" mnemonicParsing="false" onAction="#insertBTact" prefHeight="25.0" prefWidth="78.0" text="Insert">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="updateBT" layoutX="369.0" layoutY="402.0" mnemonicParsing="false" onAction="#updateBTact" prefHeight="25.0" prefWidth="78.0" text="UpDate">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="buyAllproductBT" layoutX="369.0" layoutY="439.0" mnemonicParsing="false" onAction="#buyAllproductBTact" prefHeight="30.0" prefWidth="286.0" text="Buy">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="DetailesBT" layoutX="222.0" layoutY="402.0" mnemonicParsing="false" onAction="#DetailesBTact" prefHeight="70.0" prefWidth="129.0" text="Detailes">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

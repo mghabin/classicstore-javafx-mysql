@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.effect.Blend?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="783.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.InvoicesController">
+   <children>
+      <TableView fx:id="tableInvoice" layoutX="61.0" layoutY="220.0" prefHeight="488.0" prefWidth="679.0">
+        <columns>
+          <TableColumn fx:id="PBarcode" prefWidth="145.0" text="Product Barcode" />
+            <TableColumn fx:id="PBrand" prefWidth="103.0" text="Brand" />
+          <TableColumn fx:id="PType" prefWidth="129.0" text="Type Of Product" />
+            <TableColumn fx:id="PSize" prefWidth="58.0" text="Size" />
+            <TableColumn fx:id="PPrice" minWidth="9.0" prefWidth="81.0" text="Unit Price" />
+            <TableColumn fx:id="PQuantity" minWidth="8.0" prefWidth="68.0" text="Quantity" />
+            <TableColumn fx:id="PTotal" prefWidth="93.0" text="Total" />
+        </columns>
+      </TableView>
+      <Label layoutX="595.0" layoutY="712.0" text="TOTAL :" textFill="#b60000" />
+      <Label fx:id="TOTAL" layoutX="646.0" layoutY="708.0" prefHeight="25.0" prefWidth="92.0" textFill="#b60000" />
+      <Label contentDisplay="CENTER" layoutX="633.0" layoutY="72.0" nodeOrientation="LEFT_TO_RIGHT" prefHeight="27.0" prefWidth="105.0" text="INVOICE" textAlignment="CENTER" textFill="#b50000" textOverrun="CENTER_ELLIPSIS" underline="true">
+         <font>
+            <Font name="System Bold Italic" size="26.0" />
+         </font>
+         <effect>
+            <Blend />
+         </effect></Label>
+      <Label layoutX="595.0" layoutY="124.0" text="DATE:" textFill="#b60000" />
+      <Label layoutX="565.0" layoutY="141.0" text="INVOICE #:" textFill="#b60000" />
+      <Label layoutX="280.0" layoutY="72.0" text="CLASSIC STORE" textFill="#b70000" underline="true">
+         <font>
+            <Font name="Arial Bold Italic" size="26.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="NONE" />
+         </cursor></Label>
+      <Label layoutX="345.0" layoutY="115.0" text="Rukab Street" textFill="#b60000" />
+      <Label layoutX="322.0" layoutY="132.0" text="Rammalah-Palestine" textFill="#b60000" />
+      <Label layoutX="322.0" layoutY="149.0" text="Phone: 02-2808080" textFill="#b60000" />
+      <Label layoutX="288.0" layoutY="166.0" text="Email: classic_store@gmail.com" textFill="#b60000" />
+      <Label fx:id="InvoiceDate" layoutX="636.0" layoutY="124.0" prefHeight="17.0" prefWidth="120.0" textFill="#b50000" />
+      <Label fx:id="InvoiceId" layoutX="636.0" layoutY="141.0" prefHeight="17.0" prefWidth="120.0" textFill="#b50000" />
+      <Line endX="634.0" endY="0.5" layoutX="134.0" layoutY="35.0" startX="-101.0" stroke="#b50000" />
+      <Line endX="-100.0" endY="-114.0" layoutX="133.0" layoutY="149.0" startX="-100.5" startY="605.5" stroke="#b50000" />
+      <Line endX="633.0" layoutX="133.0" layoutY="754.0" startX="-100.0" stroke="#b50000" />
+      <Line endX="99.5" endY="-267.5" layoutX="667.0" layoutY="1022.0" startX="100.5" startY="-986.0" stroke="#b00000" />
+      <Label layoutX="61.0" layoutY="72.0" text="Sold To:" textFill="#b50000" underline="true">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Label fx:id="CID" layoutX="61.0" layoutY="116.0" prefHeight="17.0" prefWidth="179.0" text="mohammad bajja" textFill="#b50000" />
+      <Label layoutX="61.0" layoutY="142.0" text="BY:" textFill="#b50000" underline="true">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Label fx:id="EID" layoutX="61.0" layoutY="183.0" prefHeight="17.0" prefWidth="179.0" text="Sabri Alawy" textFill="#b50000" />
+   </children>
+</AnchorPane>

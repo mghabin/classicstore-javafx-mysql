@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="526.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="classicstore.SupplierInterFaceController">
+   <children>
+      <TableView fx:id="supteable" layoutX="24.0" layoutY="98.0" prefHeight="318.0" prefWidth="552.0" AnchorPane.bottomAnchor="110.0" AnchorPane.leftAnchor="24.0" AnchorPane.rightAnchor="24.0" AnchorPane.topAnchor="98.0">
+        <columns>
+          <TableColumn fx:id="idCT" prefWidth="67.0" text="ID" />
+          <TableColumn fx:id="firstnameCT" prefWidth="135.0" text="First Name" />
+            <TableColumn fx:id="lastnameCT" prefWidth="136.0" text="Last Name" />
+            <TableColumn fx:id="phonenumCT" prefWidth="213.0" text="Phone Num." />
+        </columns>
+      </TableView>
+      <TextField fx:id="SearchTX" layoutX="24.0" layoutY="62.0" onKeyPressed="#searchTXact" promptText="Search" AnchorPane.leftAnchor="24.0" AnchorPane.topAnchor="62.0" />
+      <Button fx:id="backBT" layoutX="24.0" layoutY="439.0" mnemonicParsing="false" onAction="#backBTact" prefHeight="33.0" prefWidth="114.0" text="Back" AnchorPane.bottomAnchor="32.0" AnchorPane.leftAnchor="24.0">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="detailsBT" layoutX="335.0" layoutY="399.0" mnemonicParsing="false" onAction="#detailsBTact" prefHeight="33.0" prefWidth="114.0" text="Details" AnchorPane.bottomAnchor="21.0" AnchorPane.leftAnchor="335.0">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="insertBT" layoutX="335.0" layoutY="355.0" mnemonicParsing="false" onAction="#insertBTact" prefHeight="33.0" prefWidth="114.0" text="Insert" AnchorPane.bottomAnchor="65.0" AnchorPane.leftAnchor="335.0">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="updateBT" layoutX="462.0" layoutY="355.0" mnemonicParsing="false" onAction="#updateBTact" prefHeight="33.0" prefWidth="114.0" text="UpDate" AnchorPane.bottomAnchor="65.0" AnchorPane.leftAnchor="462.0">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="deleteBT" layoutX="462.0" layoutY="399.0" mnemonicParsing="false" onAction="#deleteBTact" prefHeight="33.0" prefWidth="114.0" text="Delete" AnchorPane.bottomAnchor="21.0" AnchorPane.leftAnchor="462.0">
+         <font>
+            <Font name="System Italic" size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="257.0" layoutY="14.0" text="Suppliers">
+         <font>
+            <Font name="System Italic" size="22.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
